@@ -7,7 +7,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115.0-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Deployed on](https://img.shields.io/badge/Deployed%20on-Diploi-3B82F6)](https://diploi.com)
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-Marketplace-0066FF?logo=rapidapi)](https://rapidapi.com/abdullahreda1969/api/agentforge-ai-engine)
-
+Portfolio: [https://github.com/Abdullahreda1969/abdallah-ai-portfolio](https://github.com/AbdullahReda1969/abdallah-ai-portfolio)
 ---
 
 ## 🚀 What is AgentForge?
@@ -179,7 +179,6 @@ curl -X POST "https://my-dev--agentforge-f0bc.diploi.me/v1/generate" \
 | RapidAPI | [AgentForge on RapidAPI](https://rapidapi.com/abdullahreda1969/api/agentforge-ai-engine) |
 | Documentation | [Swagger UI](https://my-dev--agentforge-f0bc.diploi.me/docs) |
 | GitHub | [github.com/abdullahreda1969/AgentForge-API](https://github.com/abdullahreda1969/AgentForge-API) |
-| Portfolio | [abdullahreda1969.github.io/Portfolio](https://abdullahreda1969.github.io/Portfolio) |
 
 📝 Articles
 How I Built an API That Generates Full Applications from Text
